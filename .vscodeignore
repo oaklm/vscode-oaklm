@@ -1,0 +1,4 @@
+test/**
+.github/**
+.gitignore
+media/chat.png

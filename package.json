@@ -1,0 +1,52 @@
+{
+  "name": "oaklm",
+  "displayName": "OakLM: DeepSeek, GLM and Kimi for Copilot Chat",
+  "description": "Use DeepSeek V4.1 Flash, GLM 5.4, Kimi and more in VS Code chat and agent mode with one low-cost API key. No Copilot plan needed. Pictures and tools work.",
+  "version": "0.1.0",
+  "publisher": "oaklm",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "galleryBanner": { "color": "#040c08", "theme": "dark" },
+  "homepage": "https://oaklm.com/with/vs-code",
+  "repository": { "type": "git", "url": "https://github.com/oaklm/vscode-oaklm.git" },
+  "bugs": { "email": "support@oaklm.com" },
+  "qna": false,
+  "pricing": "Free",
+  "engines": { "vscode": "^1.125.0" },
+  "categories": ["AI", "Chat"],
+  "keywords": ["deepseek", "deepseek v4", "glm", "kimi", "qwen", "copilot", "copilot chat", "byok", "language model", "agent", "vision", "openai compatible"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  },
+  "extensionKind": ["ui", "workspace"],
+  "contributes": {
+    "languageModelChatProviders": [
+      {
+        "vendor": "oaklm",
+        "displayName": "OakLM",
+        "icon": { "light": "media/oaklm-light.svg", "dark": "media/oaklm-dark.svg" },
+        "configuration": {
+          "type": "object",
+          "properties": {
+            "apiKey": {
+              "type": "string",
+              "secret": true,
+              "title": "API key",
+              "description": "Your OakLM API key. Get one at https://oaklm.com/#keys"
+            }
+          },
+          "required": ["apiKey"]
+        }
+      }
+    ],
+    "commands": [
+      { "command": "oaklm.addModels", "title": "Add models", "category": "OakLM" },
+      { "command": "oaklm.getKey", "title": "Get an API key", "category": "OakLM" },
+      { "command": "oaklm.openRequests", "title": "See what each request cost", "category": "OakLM" }
+    ]
+  },
+  "scripts": { "test": "node --test 'test/*.test.js'" }
+}
