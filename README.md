@@ -1,6 +1,8 @@
-# OakLM: DeepSeek, GLM and Kimi for Copilot Chat
+# DeepSeek, GLM and Kimi for Copilot Chat
 
-Use low-cost models in the chat and the agent of VS Code, with one API key.
+Use low-cost models in the chat and the agent of VS Code, with one API key from [OakLM](https://oaklm.com/?ref=vscode).
+
+**It needs an OakLM key.** A key from DeepSeek, Z.ai or Moonshot AI does not work here.
 
 ![The agent of VS Code fixes a bug in a small shop with DeepSeek V4.1 Flash 1214](https://raw.githubusercontent.com/oaklm/vscode-oaklm/main/media/chat.png)
 

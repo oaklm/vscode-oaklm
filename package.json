@@ -1,8 +1,8 @@
 {
   "name": "oaklm",
-  "displayName": "OakLM: DeepSeek, GLM and Kimi for Copilot Chat",
-  "description": "Use DeepSeek V4.1 Flash, GLM 5.4, Kimi and more in VS Code chat and agent mode with one low-cost API key. No Copilot plan needed. Pictures and tools work.",
-  "version": "0.1.0",
+  "displayName": "DeepSeek, GLM and Kimi for Copilot Chat (OakLM key required)",
+  "description": "Use DeepSeek V4.1 Flash, GLM 5.4 and Kimi in VS Code chat and agent mode. BYOK with a paid OakLM API key. No Copilot plan needed. Pictures and tools work.",
+  "version": "0.1.1",
   "publisher": "oaklm",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -14,7 +14,7 @@
   "pricing": "Free",
   "engines": { "vscode": "^1.125.0" },
   "categories": ["AI", "Chat"],
-  "keywords": ["deepseek", "deepseek v4", "glm", "kimi", "qwen", "copilot", "copilot chat", "byok", "language model", "agent", "vision", "openai compatible"],
+  "keywords": ["deepseek", "deepseek v4", "deepseek v4.1", "glm", "glm 5.4", "kimi", "qwen", "copilot", "copilot chat", "byok", "language model", "agent", "vision", "openai compatible"],
   "main": "./extension.js",
   "activationEvents": [],
   "capabilities": {
