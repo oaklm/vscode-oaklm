@@ -13,6 +13,8 @@ In our test on January 1, 2027, the agent found and fixed a bug in a small file 
 
 ## Set up
 
+Install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=oaklm.oaklm), or run `code --install-extension oaklm.oaklm`. Then:
+
 1. [Get an API key](https://oaklm.com/?ref=vscode#keys). OakLM is a paid service: credit starts at $5 and does not expire, or take a 30-day plan.
 2. Press `Ctrl+Shift+P`, on a Mac `Cmd+Shift+P`, and run **OakLM: Add models**.
 3. Press **Add Models**, choose **OakLM**, keep the group name and paste your key.
